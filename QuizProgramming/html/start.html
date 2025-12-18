@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/start.css">
+    <title>Quiz!</title>
+</head>
+<body>
+    
+
+    <div class="stars"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+
+    <div id="detective"><img src="../imgs/detective.png" alt="Detective Image" class="detective-img"></div>
+
+  <h1 id="greeting">Hello! Let's start the quiz!</h1>
+
+    <!-- Hover #1 -->
+<div class="box-1">
+  <div class="btnStart">
+    <span>Start Quiz</span>
+  </div>
+</div>
+
+  <script>
+    // Ler username da query string e colocar na saudação
+    (function(){
+      const params = new URLSearchParams(window.location.search);
+      const name = params.get('username');
+      const h1 = document.getElementById('greeting');
+      if(h1) {
+        if(name) {
+          // decodifica automaticamente
+          h1.innerHTML = 'Welcome ' + name + '!<br/>Let\'s start the quiz!';
+        } else {
+          h1.innerHTML = "Hello! Let's start the quiz!";
+        }
+      }
+    })();
+  </script>
+  <script src="../JS/start.js"></script>
+
+</body>
+</html>
